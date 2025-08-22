@@ -7,6 +7,7 @@ body,
 html {
     margin: 0;
     font-family: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    background-color: #E2E8F0;
 }
 
 .main-container {
@@ -38,6 +39,23 @@ html {
     list-style-type: none;
 }
 
+.logo {
+    font-size: 1.5rem;
+}
+
+.logo img {
+    color: white;
+    width: 50px;
+    height: auto;
+}
+
+.sections li img {
+    width: 25px;
+    height: auto;
+    margin-right: 10px;
+    color: white;
+}
+
 .content {
     grid-column: 2 / 3;
 }
@@ -51,6 +69,7 @@ html {
     grid-template-rows: 1fr 1fr;
     background-color: white;
     align-content: center;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.12);
 }
 
 .search {
@@ -63,7 +82,8 @@ html {
     border: 1px gray solid;
     border-radius: 15px;
     height: 25px;
-    width: 500px;
+    width: 700px;
+    background-color: #E2E8F0;
 }
 
 .user-status {
@@ -129,7 +149,7 @@ html {
 
 .cards {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
     gap: 15px;
 }
 
@@ -148,4 +168,31 @@ html {
     border-radius: 8px;
     padding: 1rem;
     box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+    border-left: 10px orange solid;
+}
+
+.right-card {
+    background: white;
+    border-radius: 8px;
+    padding: 1rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+}
+
+.card .project-info {
+    font-size: 12px;
+}
+
+.trending-content {
+    display: flex;
+    font-size: 13px;
+}
+
+.trending-project img {
+    width: 50px;
+    height: auto;
+    border-radius: 75px;
+}
+
+.trending-project {
+    margin-right: 15px;
 }
