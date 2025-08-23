@@ -1,0 +1,3 @@
+## odin-admin-dashboard
+
+Project assignment from https://www.theodinproject.com/lessons/node-path-intermediate-html-and-css-admin-dashboard
